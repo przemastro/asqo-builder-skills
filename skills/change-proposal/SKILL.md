@@ -1,17 +1,17 @@
 # change-proposal
 
-## Wejście
+## Input
 
-Opis problemu i zakres projektu.
+A description of the problem and the project scope.
 
-## Zadanie
+## Task
 
-Zaproponuj minimalną zmianę i testy regresji bez zapisu.
+Propose the smallest change that addresses the problem and specify regression tests. Do not write to the project.
 
-## Wynik
+## Output
 
-Plan zmiany do zatwierdzenia.
+Present a change plan for approval.
 
-## Ograniczenia
+## Constraints
 
-Tylko przekazane dane. Bez działań zewnętrznych. Oznacz braki i nie uzupełniaj ich domysłami.
+Use only the supplied data. Take no external actions. Flag missing information and do not fill gaps with guesses.

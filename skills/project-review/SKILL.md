@@ -1,17 +1,17 @@
 # project-review
 
-## Wejście
+## Input
 
-Wybrany fragment projektu i cel.
+A selected part of a project and the goal of the review.
 
-## Zadanie
+## Task
 
-Porównaj implementację z kryteriami akceptacji.
+Compare the implementation with the acceptance criteria.
 
-## Wynik
+## Output
 
-Uwagi wraz z lokalizacją i testem odtwarzającym.
+For each finding, identify its location and provide a test that reproduces the issue.
 
-## Ograniczenia
+## Constraints
 
-Tylko przekazane dane. Bez działań zewnętrznych. Oznacz braki i nie uzupełniaj ich domysłami.
+Use only the supplied data. Take no external actions. Flag missing information and do not fill gaps with guesses.
