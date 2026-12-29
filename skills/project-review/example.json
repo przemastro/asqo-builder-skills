@@ -1,0 +1,10 @@
+{
+  "checks": [
+    {
+      "location": "ui/form.js:8",
+      "test": "Wyślij pusty formularz",
+      "expected": "Błąd",
+      "observed": "Zapis"
+    }
+  ]
+}

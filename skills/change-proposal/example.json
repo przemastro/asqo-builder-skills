@@ -1,0 +1,8 @@
+{
+  "problem": "Puste pole przechodzi",
+  "scope": [
+    "ui/form.js"
+  ],
+  "expected": "Zablokuj pustą wartość",
+  "control": "Zapis poprawnej wartości"
+}
