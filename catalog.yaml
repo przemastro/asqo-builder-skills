@@ -1,0 +1,11 @@
+catalog_version: 1
+repository: przemastro/asqo-builder-skills
+skills:
+  - id: project-review
+    version: 0.1.0
+    maturity: DRAFT
+    path: skills/project-review/SKILL.md
+  - id: change-proposal
+    version: 0.1.0
+    maturity: DRAFT
+    path: skills/change-proposal/SKILL.md
