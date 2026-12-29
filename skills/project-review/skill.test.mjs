@@ -10,7 +10,7 @@ test('project-review · example and contract',async()=>{
  assert.equal(manifest.id,'project-review')
  assert.deepEqual(manifest.capabilities,[])
  const out=await execute(sample)
- assert.ok(out.includes("Rozbieżność"),out)
+ assert.ok(out.includes("Mismatch"),out)
  assert.equal(await execute(sample),out)
 })
 test('project-review · missing or inconsistent data',async()=>{

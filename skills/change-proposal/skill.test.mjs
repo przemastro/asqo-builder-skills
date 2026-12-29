@@ -10,9 +10,9 @@ test('change-proposal · example and contract',async()=>{
  assert.equal(manifest.id,'change-proposal')
  assert.deepEqual(manifest.capabilities,[])
  const out=await execute(sample)
- assert.ok(out.includes("2. Zmień"),out)
+ assert.ok(out.includes("2. Change"),out)
  assert.equal(await execute(sample),out)
 })
 test('change-proposal · missing or inconsistent data',async()=>{
- for(const bad of [null,{},[],{"problem":"Puste pole przechodzi","scope":[],"expected":"Zablokuj pustą wartość","control":"Zapis poprawnej wartości"}])await assert.rejects(execute(bad))
+ for(const bad of [null,{},[],{"problem":"The form accepts an empty field","scope":[],"expected":"Reject empty values","control":"Save a valid value"}])await assert.rejects(execute(bad))
 })

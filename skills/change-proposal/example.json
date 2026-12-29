@@ -1,8 +1,8 @@
 {
-  "problem": "Puste pole przechodzi",
+  "problem": "The form accepts an empty field",
   "scope": [
     "ui/form.js"
   ],
-  "expected": "Zablokuj pustą wartość",
-  "control": "Zapis poprawnej wartości"
+  "expected": "Reject empty values",
+  "control": "Save a valid value"
 }

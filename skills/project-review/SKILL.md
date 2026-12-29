@@ -1,43 +1,34 @@
 ---
 name: project-review
 version: 0.1.0
-description: Porównanie oczekiwanego i obserwowanego zachowania według kryteriów
+description: Compare observed behavior with acceptance criteria.
 ---
-# project-review
 
-## Wejście
+# Project review
 
-Wybrany fragment projektu i cel.
+## Input
 
-## Zadanie
+For each check, provide a location, a test description, an expected outcome and an optional observation. Use generic paths and examples.
 
-Porównaj implementację z kryteriami akceptacji.
+## Output
 
-## Wynik
+List matches, mismatches and missing observations with their location and test. The pilot compares the supplied strings and cannot inspect the source project.
 
-Uwagi wraz z lokalizacją i testem odtwarzającym.
+## Local pilot 0.1.0
 
-## Ograniczenia
-
-Tylko przekazane dane. Bez działań zewnętrznych. Oznacz braki i nie uzupełniaj ich domysłami.
-
-## Pilot lokalny 0.1.0
-
-Porównanie oczekiwanego i obserwowanego zachowania według kryteriów. Wejściem jest obiekt JSON według przykładu. Wynikiem jest tekst do przeglądu. Brak połączeń z siecią, zapisu i dostępu do urządzeń. Podawaj wyłącznie zanonimizowane dane. Daty w formacie RRRR-MM-DD.
+The pilot accepts a JSON object and returns text for review. Use synthetic data only. It makes no network requests, writes no files and has no device access.
 
 ```json
 {
   "checks": [
     {
       "location": "ui/form.js:8",
-      "test": "Wyślij pusty formularz",
-      "expected": "Błąd",
-      "observed": "Zapis"
+      "test": "Submit an empty form",
+      "expected": "Error",
+      "observed": "Saved"
     }
   ]
 }
 ```
 
-Test z katalogu skilla — `node --test skill.test.mjs`.
-
-Z katalogu repozytorium uruchom przykład poleceniem `node pilot.mjs project-review`. Własne dane przekaż jako ostatni argument, np. `node pilot.mjs project-review dane.json`. Uruchamiaj wyłącznie sprawdzony kod z tej gałęzi.
+Run `node --test skill.test.mjs` in this skill directory. To try the example from the repository root, run `node pilot.mjs project-review`. To test a different synthetic fixture, use `node pilot.mjs project-review example-input.json`. Run only reviewed code.

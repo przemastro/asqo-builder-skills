@@ -2,9 +2,9 @@
   "checks": [
     {
       "location": "ui/form.js:8",
-      "test": "Wyślij pusty formularz",
-      "expected": "Błąd",
-      "observed": "Zapis"
+      "test": "Submit an empty form",
+      "expected": "Error",
+      "observed": "Saved"
     }
   ]
 }

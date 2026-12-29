@@ -1,5 +1,5 @@
 async function run(input){
- function check(ok){if(!ok)throw Error('Sprawdź dane wejściowe według example.json')}
+ function check(ok){if(!ok)throw Error('Check the input against example.json')}
  function str(v){check(typeof v==='string'&&v.trim()&&v.length<=500&&!/[\r\n]/.test(v));return v.trim()}
  function num(v){check(Number.isFinite(v)&&v>=0&&v<=1e12);return v}
  function list(v){check(Array.isArray(v)&&v.length>0&&v.length<=1000);return v}
@@ -9,7 +9,7 @@ async function run(input){
  check(input&&typeof input==='object'&&!Array.isArray(input)&&JSON.stringify(input).length<=60000)
  const compute=({checks})=>lines(list(checks).map(x=>{
  const label=str(x.location)+' · '+str(x.test),expected=str(x.expected)
- return label+' · '+(x.observed==null?'brak wyniku':str(x.observed)===expected?'zgodne':'Rozbieżność · uzyskano '+x.observed)+' · oczekiwano '+expected
+ return label+' · '+(x.observed==null?'missing result':str(x.observed)===expected?'match':'Mismatch · observed '+x.observed)+' · expected '+expected
 }))
  const out=compute(input)
  check(typeof out==='string'&&out.length>0&&out.length<=60000)

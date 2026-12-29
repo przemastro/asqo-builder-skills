@@ -1,41 +1,32 @@
 ---
 name: change-proposal
 version: 0.1.0
-description: Plan poprawki do akceptacji z testem regresji i wycofaniem
+description: Draft a focused change plan with a regression test and rollback steps.
 ---
-# change-proposal
 
-## Wejście
+# Change proposal
 
-Opis problemu i zakres projektu.
+## Input
 
-## Zadanie
+Describe a problem, the files in scope, the expected behavior and a control case. Use generic paths and examples.
 
-Zaproponuj minimalną zmianę i testy regresji bez zapisu.
+## Output
 
-## Wynik
+Propose a reproducing test, a change limited to the approved scope, a control check and a rollback plan. The reviewer decides whether to proceed.
 
-Plan zmiany do zatwierdzenia.
+## Local pilot 0.1.0
 
-## Ograniczenia
-
-Tylko przekazane dane. Bez działań zewnętrznych. Oznacz braki i nie uzupełniaj ich domysłami.
-
-## Pilot lokalny 0.1.0
-
-Plan poprawki do akceptacji z testem regresji i wycofaniem. Wejściem jest obiekt JSON według przykładu. Wynikiem jest tekst do przeglądu. Brak połączeń z siecią, zapisu i dostępu do urządzeń. Podawaj wyłącznie zanonimizowane dane. Daty w formacie RRRR-MM-DD.
+The pilot accepts a JSON object and returns text for review. Use synthetic data only. It makes no network requests, writes no files and has no device access.
 
 ```json
 {
-  "problem": "Puste pole przechodzi",
+  "problem": "The form accepts an empty field",
   "scope": [
     "ui/form.js"
   ],
-  "expected": "Zablokuj pustą wartość",
-  "control": "Zapis poprawnej wartości"
+  "expected": "Reject empty values",
+  "control": "Save a valid value"
 }
 ```
 
-Test z katalogu skilla — `node --test skill.test.mjs`.
-
-Z katalogu repozytorium uruchom przykład poleceniem `node pilot.mjs change-proposal`. Własne dane przekaż jako ostatni argument, np. `node pilot.mjs change-proposal dane.json`. Uruchamiaj wyłącznie sprawdzony kod z tej gałęzi.
+Run `node --test skill.test.mjs` in this skill directory. To try the example from the repository root, run `node pilot.mjs change-proposal`. To test a different synthetic fixture, use `node pilot.mjs change-proposal example-input.json`. Run only reviewed code.
