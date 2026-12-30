@@ -1,0 +1,8 @@
+{
+  "problem": "The form accepts an empty field",
+  "scope": [
+    "ui/form.js"
+  ],
+  "expected": "Reject empty values",
+  "control": "Save a valid value"
+}

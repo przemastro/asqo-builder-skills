@@ -1,10 +1,10 @@
-# ASQO · Builder Assistant
+# ASQO · Builder
 
-Review development work on ASQO, Trails and Aestilibrum.
+These pilots run locally on authorized input. The Hub verifies the exact revision and sample output before approval. A repository update alone grants no permission. Never commit personal reports or credentials.
 
-## Planned skills
+## Skills
 
-- [project-review](skills/project-review/SKILL.md)
-- [change-proposal](skills/change-proposal/SKILL.md)
+- [change-proposal](skills/change-proposal/SKILL.md) · 0.1.0
+- [project-review](skills/project-review/SKILL.md) · 0.1.0
 
-These specifications are drafts (DRAFT). They grant no permissions and contain no executable code. Keep personal data, keys and device logs out of this repository.
+Run `node --test` for the synthetic test suite. For JSON pilots use `node pilot.mjs <skill-id>` to run a sample. The networking and input adapters live outside the isolated skill runtime.
